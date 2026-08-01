@@ -1,0 +1,6 @@
+# Gemini-Flow-V5 Dependencies
+pydantic-ai>=2.22.0
+gradio>=6.22.0
+python-dotenv>=1.2.2
+google-genai>=0.1.1
+openai>=2.52.0
